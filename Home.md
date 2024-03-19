@@ -32,14 +32,9 @@
 
 
 
-# Support
-Please ask questions in [this issue](https://github.com/xamvvm/xamvvm/issues/16)
-We also have a channel in the xamarin slack channel **#xamvvm** (invitation https://xamarinchat.herokuapp.com/)
-
-
 # Contribution
-You are very welcome to contribute to **xamvvm** either by reporting bus, prosposing of new features or directly contribute by making pull requests.
+You are very welcome to contribute to **xamvvm** either by reporting bus, proposing of new features or directly contribute by making pull requests.
 
-Before you start a bigger addition/refactoring and make a PR, please open an issue so that we can discuss possible implipattions of your PR and making shure that not two people work at the same feature.
+Before you start a bigger addition/refactoring and make a PR, please open an issue so that we can discuss possible implications of your PR and making sure that not two people work at the same feature.
 
 You can clone this Wiki too and help us improve documentation. If you could publish some meaningful example using **xamvvm** this would be awesome.
