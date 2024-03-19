@@ -9,7 +9,7 @@ These concrete Factories classes are available
 Both offer constructors with the same parameters
 
 ```C#
-public XamvvmFormsFactory(Application appInstance, 
+public XamvvmMauiFactory(Application appInstance, 
                           int maxPageCacheItems = 6, 
                           bool automaticAssembliesDiscovery = true, 
                           params Assembly[] additionalPagesAssemblies)
